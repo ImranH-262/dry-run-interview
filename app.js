@@ -266,7 +266,14 @@ function cameraCheck({ cta, onReady, onBack }) {
       const me = ++attempt; heard = false;
       if (!media.supported()) return fail({ name: 'x' });
       ready.disabled = sample.disabled = true;
-      try { await media.openCam(ids ?? prefs.get('devices', {})); } catch (e) { if (!dead && me === attempt) fail(e); return; }
+      msg.hidden = false; msg.innerHTML = '<p>Choose "Allow" if your browser asks to use your camera.</p>';
+      // Chrome or macOS can leave the request unanswered. Explain it, but keep waiting in case he is still choosing.
+      const slow = setTimeout(() => {
+        if (dead || me !== attempt) return;
+        msg.innerHTML = `<div role="alert"><h2>Your camera is not answering</h2><p>Look for a pop-up asking to use the camera or microphone, and allow it. If there isn't one, quit Chrome completely, open it again and come back to this page.</p><p>On a Mac, also check that Chrome is on under Camera and Microphone in System Settings, Privacy &amp; Security.</p><button class="btn" id="reload">Reload page</button></div>`;
+        $('#reload').onclick = () => location.reload();
+      }, 8000);
+      try { await media.openCam(ids ?? prefs.get('devices', {})); } catch (e) { if (!dead && me === attempt) fail(e); return; } finally { clearTimeout(slow); }
       if (dead) return media.closeCam();
       if (me !== attempt) return;
       msg.hidden = true; showLive();
