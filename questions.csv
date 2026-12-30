@@ -1,113 +1,113 @@
-school,program,question,type,prep_seconds,response_seconds
-University of Toronto,Engineering,Tell us about a time you faced a difficult challenge. What did you do to overcome it?,video,60,120
-University of Toronto,Engineering,"Introduce yourself. Why engineering, and why UofT?",video,60,120
-University of Toronto,Engineering,Which engineering idea or topic interests you?,video,60,120
-University of Toronto,Engineering,Walk through a project you built and its hardest decision.,video,60,120
-University of Toronto,Engineering,Describe critical feedback you received and what you did with it.,video,60,120
-University of Toronto,Engineering,How did you keep a team with mixed skill levels contributing?,video,60,120
-University of Toronto,Engineering,"Which engineer do you admire, and why?",video,60,120
-University of Toronto,Engineering,Describe a team activity and how it helped you.,video,60,180
-University of Toronto,Engineering,Describe a stressful group situation and how you handled it.,video,60,180
-University of Toronto,Engineering,"At the end of your university career, how would you know that your time at UofT has been successful?",video,60,180
-University of Toronto,Engineering,Why UofT?,video,60,120
-University of Toronto,Engineering,Where would you put a limited number of bike-share stations on campus? Name your three key variables.,video,30,180
-University of Toronto,Engineering,What three steps would you use to estimate the number of elementary schools in a city of 5 million?,video,30,180
-University of Toronto,Engineering,How would you cut waiting time in a school cafeteria?,video,30,180
-University of Toronto,Engineering,Walk through a difficult math or logic problem and how you solved it.,video,30,180
-University of Toronto,Engineering,"You must move 100 people across a river quickly, with one boat that carries 500 kg. What three facts do you need first?",video,30,180
-University of Toronto,Engineering,You have 15 solar panels of different sizes and materials. How would you test whether a new material captures more energy?,video,30,180
-University of Toronto,Engineering,Three rocks of different mass roll downhill. How would you find each one's speed and the force needed?,video,30,180
-University of Toronto,Engineering,Should large cities cap rent?,video,30,180
-University of Toronto,Engineering,How many paint buckets are required to paint a school?,video,30,180
-University of Toronto,Engineering,How many bowls of ramen are served a day in a ramen shop?,video,30,180
-University of Toronto,Engineering,How many people enter and exit UofT's Myhal Engineering building a day?,video,30,180
-University of Toronto,Engineering,What factors should a community consider when implementing infrastructure to support the growing popularity of electric cars?,video,30,180
-University of Toronto,Engineering,How would you deliver a pizza to a space station?,video,30,180
-University of Toronto,Engineering,How would you go about setting up water fountains in a building?,video,30,180
-University of Toronto,Engineering,You have one boat that holds roughly 7 to 10 people and 100 volunteers to get across a river quickly. What three things could you do?,video,30,180
-University of Waterloo,Engineering,"What experience(s), inside or outside the classroom, motivated you to apply to your chosen engineering program?",video,30,90
-McMaster University,Engineering,"Think of an activity, role, or responsibility you care about outside of the classroom. What have you learned from it, and how has it made a difference for others, like your teammates, friends or community?",video,10,120
-McMaster University,Engineering,Describe a situation where a group you were a part of faced a challenge or setback. How did you help the group move forward?,video,10,120
-McMaster University,Engineering,Tell us about a time when you tested an idea or solution to see if it would work. Explain how you chose your approach and what you learned from the experience.,video,10,120
-McMaster University,Engineering,Tell us about a situation where something didn't go to plan. How did you respond and what did you learn from it?,video,10,120
-McMaster University,Engineering,Tell me about a time where you had a personal problem that prevented you from doing your part of a group project. What did you do and how did the rest of the group respond?,video,10,120
-McMaster University,Engineering,Do you think it is important to go out of your comfort zone sometimes? Explain your answer in detail.,video,10,120
-McMaster University,Engineering,Describe a time when you had a task that felt difficult or impossible. How did you react and what did you do?,video,10,120
-McMaster University,Engineering,Describe what escaping your boundaries means and how it's useful in the real world.,video,10,120
-McMaster University,Engineering,Describe how you split up tasks on a particular day. What was your reaction and outcome?,video,10,120
-McMaster University,Engineering,Describe an accomplishment you are most proud of.,written,0,420
-McMaster University,Engineering,Please tell me about an initiative you did outside the classroom. Why is this important to you and what impact does it have?,written,0,420
-McMaster University,Engineering,Describe resources you used to perform tasks outside of school.,written,0,420
-General practice,,Tell me about a time you faced a conflict between team members. How did you deal with it?,video,60,120
-General practice,,Tell me about a time you faced a difficult challenge. What did you do to overcome it?,video,60,120
-General practice,,Tell me about a time something you worked on failed. What did you learn?,video,60,120
-General practice,,Tell me about a time you led a group. How did you get everyone to contribute?,video,60,120
-General practice,,"Tell me about a time you designed, built or fixed something. How did you decide on your approach?",video,60,120
-General practice,,Tell me about a time you received tough feedback. What did you change?,video,60,120
-General practice,,Tell me about a time things didn't go to plan or time was short. How did you respond?,video,60,120
-General practice,,What are your goals and why?,video,60,120
-General practice,,"What are you most proud of, and why?",video,60,120
-General practice,,What do you want the university to remember about you?,video,60,120
-General practice,,"What impact do you want to have, and what types of problems do you want to solve?",video,60,120
-General practice,,"What are your interests, and what have they taught you?",video,60,120
-General practice,,"How would your friends, teachers and teammates describe you?",video,60,120
-General practice,,What do you plan to pursue at university outside of your coursework?,video,60,120
-General practice,,"What is engineering, and what does it mean to you?",video,60,120
-General practice,,Why engineering? What specifically interests you about it?,video,60,120
-General practice,,What will you uniquely bring to an engineering program?,video,60,120
-General practice,,What makes you a good fit for engineering?,video,60,120
-General practice,,What have you done to show your interest in engineering?,video,60,120
-General practice,,What trends or technologies do you think will shape the future of engineering?,video,60,120
-General practice,,Who inspires you in the engineering field?,video,60,120
-General practice,,Why mechanical engineering?,video,60,120
-General practice,,What is an engineering topic you have been tracking recently? What interests you about it?,video,60,120
-University of Toronto,Engineering,Tell us about a time you led others. How did you make sure everyone was heard?,video,60,120
-University of Toronto,Engineering,"Describe something you taught yourself. What made you start, and how did you keep going?",video,60,120
-University of Toronto,Engineering,"Which part of your chosen engineering program excites you most, and why?",video,60,120
-University of Toronto,Engineering,Tell us about someone who has influenced you. What did they teach you?,video,60,120
-University of Toronto,Engineering,What is an accomplishment you worked hard for? What did it take to get there?,video,60,120
-University of Toronto,Engineering,Tell us about a time you failed at something that mattered to you. What did you do next?,video,60,180
-University of Toronto,Engineering,Describe a time you disagreed with a teammate. How did you reach a decision?,video,60,180
-University of Toronto,Engineering,Tell us about a time you had to balance several commitments at once. How did you decide what came first?,video,60,180
-University of Toronto,Engineering,Describe a problem in your school or community that you helped solve. What was your role?,video,60,180
-University of Toronto,Engineering,Tell us about a time you had to choose between what was easy and what was right. What did you do?,video,60,180
-University of Toronto,Engineering,A city can afford to add only five new bus stops. Name the three factors you would use to choose where they go.,video,30,180
-University of Toronto,Engineering,What three steps would you use to estimate how many litres of water your school uses in a day?,video,30,180
-University of Toronto,Engineering,How would you estimate the number of traffic lights in Toronto?,video,30,180
-University of Toronto,Engineering,You have three phone case materials. How would you test which one protects a phone best when it is dropped?,video,30,180
-University of Toronto,Engineering,An elevator in a busy building has long waits every morning. How would you reduce them without adding another elevator?,video,30,180
-University of Toronto,Engineering,You need to get clean drinking water to a remote community. What three facts do you need first?,video,30,180
-University of Toronto,Engineering,"A bridge must be built from only paper and tape. How would you decide on a design, and how would you test it?",video,30,180
-University of Toronto,Engineering,How would you redesign a backpack for a student who uses a wheelchair?,video,30,180
-University of Toronto,Engineering,Should cities ban cars from their downtown cores? Give your reasoning.,video,30,180
-University of Toronto,Engineering,A power outage hits a hospital and the backup generator covers only half its needs. How would you decide what stays on?,video,30,180
-McMaster University,Engineering,"Tell us about a time you helped someone in your school or community. What did you do, and what changed because of it?",video,10,120
-McMaster University,Engineering,Describe a commitment you have kept for more than a year. Why have you stuck with it?,video,10,120
-McMaster University,Engineering,"What is a cause or issue you care about, and what have you done about it?",video,10,120
-McMaster University,Engineering,Describe a time you worked with someone whose approach was very different from yours. How did you make it work?,video,10,120
-McMaster University,Engineering,Tell us about a time a teammate was not contributing. What did you do?,video,10,120
-McMaster University,Engineering,Describe a time you changed your mind because of someone else's idea. What did you learn?,video,10,120
-McMaster University,Engineering,Tell us about a time you found a better way to do something. How did you know it was better?,video,10,120
-McMaster University,Engineering,"Describe a time you had to solve a problem with limited time, money or materials. What did you come up with?",video,10,120
-McMaster University,Engineering,"If you could improve one thing about your school, what would it be and how would you test your idea?",video,10,120
-McMaster University,Engineering,Tell us about a time you did not get something you wanted. How did you handle it?,video,10,120
-McMaster University,Engineering,Describe a skill or subject you struggled with at first. What did you do to improve?,video,10,120
-McMaster University,Engineering,Tell us about a time you had to adapt to a sudden change. What did you do first?,video,10,120
-McMaster University,Engineering,"Describe a project or activity you started or improved. What was your role, and what was the result?",written,0,420
-McMaster University,Engineering,"Describe a time you worked as part of a team to reach a goal. What did you contribute, and what did you learn about yourself?",written,0,420
-McMaster University,Engineering,Explain a time you used creativity to solve a problem. How did you arrive at your solution?,written,0,420
-McMaster University,Engineering,Describe a setback that changed how you approach challenges. What do you do differently now?,written,0,420
-General practice,,Tell us about yourself.,video,60,120
-General practice,,"What is your greatest strength, and when have you used it?",video,60,120
-General practice,,"What is a weakness you are working on, and what have you done to improve it?",video,60,120
-General practice,,How do you manage your time when you have several deadlines at once?,video,60,120
-General practice,,Tell me about a time you showed initiative without being asked.,video,60,120
-General practice,,Tell me about a time you faced an ethical dilemma. How did you decide what to do?,video,60,120
-General practice,,How will you handle the move from high school to a demanding university program?,video,60,120
-General practice,,Is there anything else you would like the admissions committee to know about you?,video,60,120
-General practice,,"Some engineering programs have a common first year and others admit you directly to a discipline. Which suits you better, and why?",video,60,120
-General practice,,What do you hope to gain from co-op or internship terms during your degree?,video,60,120
-General practice,,Why would you want to combine an engineering degree with a business degree?,video,60,120
-General practice,,What responsibilities do engineers have to the public?,video,60,120
-General practice,,Describe a problem in Canada that engineers should be working on. How would you approach it?,video,60,120
-General practice,,"Which student club or design team would you want to join at university, and what would you contribute?",video,60,120
+school,program,question,type,prep_seconds,response_seconds,category
+University of Toronto,Engineering,Tell us about a time you faced a difficult challenge. What did you do to overcome it?,video,60,120,Personal
+University of Toronto,Engineering,"Introduce yourself. Why engineering, and why UofT?",video,60,120,Personal
+University of Toronto,Engineering,Which engineering idea or topic interests you?,video,60,120,Personal
+University of Toronto,Engineering,Walk through a project you built and its hardest decision.,video,60,120,Personal
+University of Toronto,Engineering,Describe critical feedback you received and what you did with it.,video,60,120,Personal
+University of Toronto,Engineering,How did you keep a team with mixed skill levels contributing?,video,60,120,Personal
+University of Toronto,Engineering,"Which engineer do you admire, and why?",video,60,120,Personal
+University of Toronto,Engineering,Describe a team activity and how it helped you.,video,60,180,Personal
+University of Toronto,Engineering,Describe a stressful group situation and how you handled it.,video,60,180,Personal
+University of Toronto,Engineering,"At the end of your university career, how would you know that your time at UofT has been successful?",video,60,180,Personal
+University of Toronto,Engineering,Why UofT?,video,60,120,Personal
+University of Toronto,Engineering,Where would you put a limited number of bike-share stations on campus? Name your three key variables.,video,30,180,Problem-solving
+University of Toronto,Engineering,What three steps would you use to estimate the number of elementary schools in a city of 5 million?,video,30,180,Problem-solving
+University of Toronto,Engineering,How would you cut waiting time in a school cafeteria?,video,30,180,Problem-solving
+University of Toronto,Engineering,Walk through a difficult math or logic problem and how you solved it.,video,30,180,Problem-solving
+University of Toronto,Engineering,"You must move 100 people across a river quickly, with one boat that carries 500 kg. What three facts do you need first?",video,30,180,Problem-solving
+University of Toronto,Engineering,You have 15 solar panels of different sizes and materials. How would you test whether a new material captures more energy?,video,30,180,Problem-solving
+University of Toronto,Engineering,Three rocks of different mass roll downhill. How would you find each one's speed and the force needed?,video,30,180,Problem-solving
+University of Toronto,Engineering,Should large cities cap rent?,video,30,180,Problem-solving
+University of Toronto,Engineering,How many paint buckets are required to paint a school?,video,30,180,Problem-solving
+University of Toronto,Engineering,How many bowls of ramen are served a day in a ramen shop?,video,30,180,Problem-solving
+University of Toronto,Engineering,How many people enter and exit UofT's Myhal Engineering building a day?,video,30,180,Problem-solving
+University of Toronto,Engineering,What factors should a community consider when implementing infrastructure to support the growing popularity of electric cars?,video,30,180,Problem-solving
+University of Toronto,Engineering,How would you deliver a pizza to a space station?,video,30,180,Problem-solving
+University of Toronto,Engineering,How would you go about setting up water fountains in a building?,video,30,180,Problem-solving
+University of Toronto,Engineering,You have one boat that holds roughly 7 to 10 people and 100 volunteers to get across a river quickly. What three things could you do?,video,30,180,Problem-solving
+University of Waterloo,Engineering,"What experience(s), inside or outside the classroom, motivated you to apply to your chosen engineering program?",video,30,90,Personal
+McMaster University,Engineering,"Think of an activity, role, or responsibility you care about outside of the classroom. What have you learned from it, and how has it made a difference for others, like your teammates, friends or community?",video,10,120,Personal
+McMaster University,Engineering,Describe a situation where a group you were a part of faced a challenge or setback. How did you help the group move forward?,video,10,120,Personal
+McMaster University,Engineering,Tell us about a time when you tested an idea or solution to see if it would work. Explain how you chose your approach and what you learned from the experience.,video,10,120,Personal
+McMaster University,Engineering,Tell us about a situation where something didn't go to plan. How did you respond and what did you learn from it?,video,10,120,Personal
+McMaster University,Engineering,Tell me about a time where you had a personal problem that prevented you from doing your part of a group project. What did you do and how did the rest of the group respond?,video,10,120,Personal
+McMaster University,Engineering,Do you think it is important to go out of your comfort zone sometimes? Explain your answer in detail.,video,10,120,Personal
+McMaster University,Engineering,Describe a time when you had a task that felt difficult or impossible. How did you react and what did you do?,video,10,120,Personal
+McMaster University,Engineering,Describe what escaping your boundaries means and how it's useful in the real world.,video,10,120,Personal
+McMaster University,Engineering,Describe how you split up tasks on a particular day. What was your reaction and outcome?,video,10,120,Personal
+McMaster University,Engineering,Describe an accomplishment you are most proud of.,written,0,420,Personal
+McMaster University,Engineering,Please tell me about an initiative you did outside the classroom. Why is this important to you and what impact does it have?,written,0,420,Personal
+McMaster University,Engineering,Describe resources you used to perform tasks outside of school.,written,0,420,Personal
+General practice,,Tell me about a time you faced a conflict between team members. How did you deal with it?,video,60,120,Personal
+General practice,,Tell me about a time you faced a difficult challenge. What did you do to overcome it?,video,60,120,Personal
+General practice,,Tell me about a time something you worked on failed. What did you learn?,video,60,120,Personal
+General practice,,Tell me about a time you led a group. How did you get everyone to contribute?,video,60,120,Personal
+General practice,,"Tell me about a time you designed, built or fixed something. How did you decide on your approach?",video,60,120,Personal
+General practice,,Tell me about a time you received tough feedback. What did you change?,video,60,120,Personal
+General practice,,Tell me about a time things didn't go to plan or time was short. How did you respond?,video,60,120,Personal
+General practice,,What are your goals and why?,video,60,120,Personal
+General practice,,"What are you most proud of, and why?",video,60,120,Personal
+General practice,,What do you want the university to remember about you?,video,60,120,Personal
+General practice,,"What impact do you want to have, and what types of problems do you want to solve?",video,60,120,Personal
+General practice,,"What are your interests, and what have they taught you?",video,60,120,Personal
+General practice,,"How would your friends, teachers and teammates describe you?",video,60,120,Personal
+General practice,,What do you plan to pursue at university outside of your coursework?,video,60,120,Personal
+General practice,,"What is engineering, and what does it mean to you?",video,60,120,Engineering fit
+General practice,,Why engineering? What specifically interests you about it?,video,60,120,Engineering fit
+General practice,,What will you uniquely bring to an engineering program?,video,60,120,Engineering fit
+General practice,,What makes you a good fit for engineering?,video,60,120,Engineering fit
+General practice,,What have you done to show your interest in engineering?,video,60,120,Engineering fit
+General practice,,What trends or technologies do you think will shape the future of engineering?,video,60,120,Engineering fit
+General practice,,Who inspires you in the engineering field?,video,60,120,Engineering fit
+General practice,,Why mechanical engineering?,video,60,120,Engineering fit
+General practice,,What is an engineering topic you have been tracking recently? What interests you about it?,video,60,120,Engineering fit
+University of Toronto,Engineering,Tell us about a time you led others. How did you make sure everyone was heard?,video,60,120,Personal
+University of Toronto,Engineering,"Describe something you taught yourself. What made you start, and how did you keep going?",video,60,120,Personal
+University of Toronto,Engineering,"Which part of your chosen engineering program excites you most, and why?",video,60,120,Personal
+University of Toronto,Engineering,Tell us about someone who has influenced you. What did they teach you?,video,60,120,Personal
+University of Toronto,Engineering,What is an accomplishment you worked hard for? What did it take to get there?,video,60,120,Personal
+University of Toronto,Engineering,Tell us about a time you failed at something that mattered to you. What did you do next?,video,60,180,Personal
+University of Toronto,Engineering,Describe a time you disagreed with a teammate. How did you reach a decision?,video,60,180,Personal
+University of Toronto,Engineering,Tell us about a time you had to balance several commitments at once. How did you decide what came first?,video,60,180,Personal
+University of Toronto,Engineering,Describe a problem in your school or community that you helped solve. What was your role?,video,60,180,Personal
+University of Toronto,Engineering,Tell us about a time you had to choose between what was easy and what was right. What did you do?,video,60,180,Personal
+University of Toronto,Engineering,A city can afford to add only five new bus stops. Name the three factors you would use to choose where they go.,video,30,180,Problem-solving
+University of Toronto,Engineering,What three steps would you use to estimate how many litres of water your school uses in a day?,video,30,180,Problem-solving
+University of Toronto,Engineering,How would you estimate the number of traffic lights in Toronto?,video,30,180,Problem-solving
+University of Toronto,Engineering,You have three phone case materials. How would you test which one protects a phone best when it is dropped?,video,30,180,Problem-solving
+University of Toronto,Engineering,An elevator in a busy building has long waits every morning. How would you reduce them without adding another elevator?,video,30,180,Problem-solving
+University of Toronto,Engineering,You need to get clean drinking water to a remote community. What three facts do you need first?,video,30,180,Problem-solving
+University of Toronto,Engineering,"A bridge must be built from only paper and tape. How would you decide on a design, and how would you test it?",video,30,180,Problem-solving
+University of Toronto,Engineering,How would you redesign a backpack for a student who uses a wheelchair?,video,30,180,Problem-solving
+University of Toronto,Engineering,Should cities ban cars from their downtown cores? Give your reasoning.,video,30,180,Problem-solving
+University of Toronto,Engineering,A power outage hits a hospital and the backup generator covers only half its needs. How would you decide what stays on?,video,30,180,Problem-solving
+McMaster University,Engineering,"Tell us about a time you helped someone in your school or community. What did you do, and what changed because of it?",video,10,120,Personal
+McMaster University,Engineering,Describe a commitment you have kept for more than a year. Why have you stuck with it?,video,10,120,Personal
+McMaster University,Engineering,"What is a cause or issue you care about, and what have you done about it?",video,10,120,Personal
+McMaster University,Engineering,Describe a time you worked with someone whose approach was very different from yours. How did you make it work?,video,10,120,Personal
+McMaster University,Engineering,Tell us about a time a teammate was not contributing. What did you do?,video,10,120,Personal
+McMaster University,Engineering,Describe a time you changed your mind because of someone else's idea. What did you learn?,video,10,120,Personal
+McMaster University,Engineering,Tell us about a time you found a better way to do something. How did you know it was better?,video,10,120,Personal
+McMaster University,Engineering,"Describe a time you had to solve a problem with limited time, money or materials. What did you come up with?",video,10,120,Personal
+McMaster University,Engineering,"If you could improve one thing about your school, what would it be and how would you test your idea?",video,10,120,Personal
+McMaster University,Engineering,Tell us about a time you did not get something you wanted. How did you handle it?,video,10,120,Personal
+McMaster University,Engineering,Describe a skill or subject you struggled with at first. What did you do to improve?,video,10,120,Personal
+McMaster University,Engineering,Tell us about a time you had to adapt to a sudden change. What did you do first?,video,10,120,Personal
+McMaster University,Engineering,"Describe a project or activity you started or improved. What was your role, and what was the result?",written,0,420,Personal
+McMaster University,Engineering,"Describe a time you worked as part of a team to reach a goal. What did you contribute, and what did you learn about yourself?",written,0,420,Personal
+McMaster University,Engineering,Explain a time you used creativity to solve a problem. How did you arrive at your solution?,written,0,420,Personal
+McMaster University,Engineering,Describe a setback that changed how you approach challenges. What do you do differently now?,written,0,420,Personal
+General practice,,Tell us about yourself.,video,60,120,Personal
+General practice,,"What is your greatest strength, and when have you used it?",video,60,120,Personal
+General practice,,"What is a weakness you are working on, and what have you done to improve it?",video,60,120,Personal
+General practice,,How do you manage your time when you have several deadlines at once?,video,60,120,Personal
+General practice,,Tell me about a time you showed initiative without being asked.,video,60,120,Personal
+General practice,,Tell me about a time you faced an ethical dilemma. How did you decide what to do?,video,60,120,Personal
+General practice,,How will you handle the move from high school to a demanding university program?,video,60,120,Personal
+General practice,,Is there anything else you would like the admissions committee to know about you?,video,60,120,Personal
+General practice,,"Some engineering programs have a common first year and others admit you directly to a discipline. Which suits you better, and why?",video,60,120,Engineering fit
+General practice,,What do you hope to gain from co-op or internship terms during your degree?,video,60,120,Engineering fit
+General practice,,Why would you want to combine an engineering degree with a business degree?,video,60,120,Engineering fit
+General practice,,What responsibilities do engineers have to the public?,video,60,120,Engineering fit
+General practice,,Describe a problem in Canada that engineers should be working on. How would you approach it?,video,60,120,Engineering fit
+General practice,,"Which student club or design team would you want to join at university, and what would you contribute?",video,60,120,Engineering fit

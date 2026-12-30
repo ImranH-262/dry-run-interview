@@ -1,4 +1,5 @@
-import { loadQuestions } from './questions.js';
+import { loadQuestions, fillFormat } from './questions.js';
+import { FORMATS } from './config.js';
 import * as db from './store.js';
 import * as media from './media.js';
 import { icon } from './icons.js';
@@ -136,17 +137,20 @@ async function sessionsPage() {
 function interviewSetup() {
   const schools = [...new Set(bank.questions.map(q => q.school))];
   if (!schools.length) return noQuestions();
-  const pick = { school: '', program: '', kind: 'all', n: 5, ...prefs.get('setup', {}) };
+  const pick = { school: '', program: '', format: 'real', kind: 'all', n: 5, ...prefs.get('setup', {}) };
   if (!schools.includes(pick.school)) pick.school = schools[0];
   const inSchool = () => bank.questions.filter(q => q.school === pick.school);
   // A question with no program applies to every program at that school.
-  const pool = () => inSchool().filter(q => (!pick.program || !q.program || q.program === pick.program) && (pick.kind === 'all' || q.type === pick.kind));
+  const inProgram = () => inSchool().filter(q => !pick.program || !q.program || q.program === pick.program);
+  const pool = () => inProgram().filter(q => pick.kind === 'all' || q.type === pick.kind);
+  const format = () => FORMATS[pick.school], canReal = () => !!fillFormat(format(), inProgram()), isReal = () => pick.format === 'real' && canReal();
   view(`<h1>Set up your interview</h1>
     <div class="setup"><form id="setup">
       <fieldset><legend>School</legend><div class="tiles">${schools.map(s => `<label class="tile"><input type="radio" name="school" value="${esc(s)}"><span><strong>${esc(s)}</strong><small>${plural(bank.questions.filter(q => q.school === s).length, 'question')}</small></span></label>`).join('')}</div></fieldset>
       <fieldset id="programs"></fieldset>
+      <fieldset id="formats"></fieldset>
       <fieldset id="kinds"></fieldset>
-      <fieldset><legend>Number of questions</legend><div class="stepper"><button type="button" class="icon-btn" id="less" aria-label="One fewer question">${icon('minus')}</button><output id="n" aria-live="polite"></output><button type="button" class="icon-btn" id="more" aria-label="One more question">${icon('plus')}</button><span id="avail"></span></div></fieldset>
+      <fieldset id="count"><legend>Number of questions</legend><div class="stepper"><button type="button" class="icon-btn" id="less" aria-label="One fewer question">${icon('minus')}</button><output id="n" aria-live="polite"></output><button type="button" class="icon-btn" id="more" aria-label="One more question">${icon('plus')}</button><span id="avail"></span></div></fieldset>
     </form>
     <aside class="summary"><h2 id="sum-title"></h2><p id="sum-time"></p>
       <ul><li>${icon('timer')}Prep time runs first, then recording starts by itself.</li><li>${icon('video-camera')}You get one take per question. No replays until the end.</li><li>${icon('check')}Submit early, or let the time run out.</li></ul>
@@ -158,15 +162,20 @@ function interviewSetup() {
       const programs = [...new Set(inSchool().map(q => q.program).filter(Boolean))];
       if (!programs.includes(pick.program)) pick.program = '';
       if (part !== 'program' && part !== 'kind') { $('#programs').hidden = !programs.length; $('#programs').innerHTML = `<legend>Program</legend>${chips('program', [['', 'All programs'], ...programs.map(p => [p, p])])}`; }
-      const base = inSchool().filter(q => !pick.program || !q.program || q.program === pick.program), both = new Set(base.map(q => q.type)).size > 1;
+      $('#formats').hidden = !canReal();
+      if (part !== 'format') $('#formats').innerHTML = canReal() ? `<legend>Format</legend>${chips('format', [['real', 'Real format'], ['own', 'Choose your own']])}<p class="fine" id="format-note"></p>` : '';
+      const both = new Set(inProgram().map(q => q.type)).size > 1;
       if (!both) pick.kind = 'all';
-      if (part !== 'kind') { $('#kinds').hidden = !both; $('#kinds').innerHTML = `<legend>Question type</legend>${chips('kind', [['all', 'Video and written'], ['video', 'Video only'], ['written', 'Written only']])}`; }
+      if (part !== 'kind') { $('#kinds').hidden = !both || isReal(); $('#kinds').innerHTML = `<legend>Question type</legend>${chips('kind', [['all', 'Video and written'], ['video', 'Video only'], ['written', 'Written only']])}`; }
     }
+    const real = isReal(); $('#count').hidden = real;
+    if ($('#format-note')) $('#format-note').textContent = real ? format().about : `Pick the ${$('#kinds').hidden ? '' : 'type and '}number of questions.`;
     const p = pool(); pick.n = Math.min(Math.max(1, pick.n), p.length);
     $('#n').textContent = pick.n; $('#avail').textContent = `${p.length} available`;
     $('#less').disabled = pick.n <= 1; $('#more').disabled = pick.n >= p.length;
-    $('#sum-title').textContent = plural(pick.n, 'question');
-    $('#sum-time').textContent = `${[pick.school, pick.program].filter(Boolean).join(', ')}. Allow ${about(lengthOf(p) / p.length * pick.n)}.`;
+    const mix = real && fillFormat(format(), inProgram());
+    $('#sum-title').textContent = plural(real ? mix.length : pick.n, 'question');
+    $('#sum-time').textContent = `${[pick.school, pick.program].filter(Boolean).join(', ')}. Allow ${about(real ? lengthOf(mix) : lengthOf(p) / p.length * pick.n)}.`;
     prefs.set('setup', pick);
   };
   $('#setup').onsubmit = e => e.preventDefault();
@@ -176,8 +185,8 @@ function interviewSetup() {
   $('#start').onclick = async () => {
     const seen = await history();
     // Least recently answered first, in random order among ties.
-    const qs = shuffle(pool()).sort((a, b) => (seen.get(a.key)?.last || 0) - (seen.get(b.key)?.last || 0)).slice(0, pick.n);
-    begin('interview', shuffle(qs), pick);
+    const fresh = list => shuffle(list).sort((a, b) => (seen.get(a.key)?.last || 0) - (seen.get(b.key)?.last || 0));
+    begin('interview', isReal() ? fillFormat(format(), fresh(inProgram())) : shuffle(fresh(pool()).slice(0, pick.n)), pick);
   };
   update();
 }

@@ -37,9 +37,24 @@ const ALIASES = {
   type: ['type', 'format', 'question type', 'response type'],
   prep: ['prep_seconds', 'prep', 'prep time', 'preparation time', 'prep seconds', 'time to prepare', 'preparation'],
   response: ['response_seconds', 'response', 'response time', 'response seconds', 'time to respond', 'answer time', 'time to answer'],
+  category: ['category', 'theme', 'topic'],
 };
 const norm = s => String(s ?? '').trim().toLowerCase().replace(/[_\s]+/g, ' ').replace(/\s*\(.*\)$/, '');
 export const keyOf = q => [q.school, q.program, q.text].map(norm).join('|');
+
+// One question per slot, in order, or null if the sheet can't fill them all.
+// `pool` should already be in the order you'd like questions used.
+export function fillFormat(format, pool) {
+  const plain = s => norm(s).replace(/[^a-z0-9]+/g, ' '), used = new Set(), out = [];
+  for (const slot of format?.slots || []) {
+    const free = pool.filter(q => !used.has(q.key) && q.type === slot.type);
+    const fits = slot.category ? free.filter(q => plain(q.category) === plain(slot.category)) : free;
+    const q = fits.find(q => !slot.response || q.response === slot.response) || fits[0];
+    if (!q) return null;
+    used.add(q.key); out.push(q);
+  }
+  return out.length ? out : null;
+}
 
 export function readQuestions(csv) {
   const rows = parseCSV(csv);
@@ -64,7 +79,7 @@ export function readQuestions(csv) {
       issues.push({ row: n, problem: v === null ? `No ${label}. Used ${fallback} seconds.` : `${label[0].toUpperCase() + label.slice(1)} "${get(r, name)}" can't be used. Used ${fallback} seconds.` });
       return fallback;
     };
-    const q = { school: get(r, 'school') || 'General', program: get(r, 'program'), text, type,
+    const q = { school: get(r, 'school') || 'General', program: get(r, 'program'), category: get(r, 'category'), text, type,
       prep: type === 'written' ? 0 : time('prep', 'prep time', 30, 0, 900),
       response: time('response', 'response time', type === 'written' ? 300 : 90, 5, 3600) };
     q.key = keyOf(q);
