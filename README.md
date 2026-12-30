@@ -4,7 +4,9 @@ A small site for practising timed, one-way video interviews. Recordings stay in 
 
 ## Change the questions
 
-Either edit `questions.csv`, or put a Google Sheet link in `config.js` (share the sheet as "Anyone with the link can view").
+Edit the Google Sheet linked in `config.js`. It must be shared as "Anyone with the link can view". Changes show up when the page is reloaded.
+
+`questions.csv` is a backup copy, used only if the sheet can't be reached on a first visit.
 
 Columns: `school, program, question, type, prep_seconds, response_seconds`
 
