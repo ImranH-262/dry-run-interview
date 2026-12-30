@@ -1,0 +1,19 @@
+# Dry Run
+
+A small site for practising timed, one-way video interviews. Recordings stay in the browser that made them. Nothing is uploaded. Not affiliated with any interview platform.
+
+## Change the questions
+
+Either edit `questions.csv`, or put a Google Sheet link in `config.js` (share the sheet as "Anyone with the link can view").
+
+Columns: `school, program, question, type, prep_seconds, response_seconds`
+
+- `type` is `video` or `written`. Written questions have no prep time.
+- Leave `program` blank if a question applies to every program at that school.
+- Times can be `90`, `1:30` or `2 min`.
+
+## Run it on your own computer
+
+    python3 -m http.server 8000
+
+Then open http://localhost:8000 in Chrome.
